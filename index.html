@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050a14">
+  <meta name="description" content="Portofolio pribadi Tasykia Ayu Karina, pelajar SMA Taruna Nusantara yang memiliki minat dalam bidang akademik, kepemimpinan, teknologi digital, dan pengembangan diri.">
+  <title>Tasykia Ayu Karina | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <canvas id="ambientCanvas" aria-hidden="true"></canvas>
+
+  <header id="navbar" class="navbar">
+    <div class="container nav-container">
+      <a class="brand-logo" href="#home" aria-label="Beranda Tasykia">
+        <span class="monogram">TAK</span>
+        <span class="brand-text">Tasykia<span class="accent-dot">.</span></span>
+      </a>
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-list" id="navMenu">
+          <li><a class="nav-link active" href="#home">Beranda</a></li>
+          <li><a class="nav-link" href="#about">Biodata</a></li>
+          <li><a class="nav-link" href="#experience">Organisasi</a></li>
+          <li><a class="nav-link" href="#achievements">Prestasi</a></li>
+          <li><a class="nav-link" href="#projects">Kegiatan</a></li>
+          <li><a class="nav-link" href="#gallery">Dokumentasi</a></li>
+          <li><a class="nav-link" href="#contact">Kontak</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Ubah tema warna">
+          <i class="sun-icon" data-lucide="sun"></i>
+          <i class="moon-icon" data-lucide="moon"></i>
+        </button>
+        <button class="icon-btn hamburger-btn" id="hamburgerBtn" type="button" aria-label="Buka navigasi" aria-expanded="false">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="hero-glow glow-1"></div>
+      <div class="hero-glow glow-2"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge"><span class="pulse-dot"></span> Pelajar SMA Taruna Nusantara</div>
+          <h1 class="hero-title">Halo, Saya <span class="gradient-text">Tasykia Ayu Karina!</span></h1>
+          <div class="typing-wrapper"><span class="typing-prefix">Saya adalah seorang </span><span id="typingText"></span><span class="typing-cursor">|</span></div>
+          <p class="hero-description">A student, achiever, and lifelong learner. Saya memiliki semangat untuk terus berkembang melalui akademik, organisasi, kepemimpinan, kreativitas, dan berbagai pengalaman baru.</p>
+          <p class="hero-motto">“Chasing knowledge, creating opportunities, and inspiring others.”</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#about"><i data-lucide="user-round"></i> Kenali Saya</a>
+            <a class="btn btn-outline" href="#contact"><i data-lucide="send"></i> Hubungi Saya</a>
+            <button class="btn btn-secondary" id="openCardModalBtn" type="button"><i data-lucide="contact"></i> Lihat Kartu Profil</button>
+          </div>
+          <div class="hero-metrics">
+            <div><span class="metric-number">3+</span><span class="metric-label">Tahun Pengalaman Kepemimpinan</span></div>
+            <span class="metric-divider"></span>
+            <div><span class="metric-number">15+</span><span class="metric-label">Achievements</span></div>
+            <span class="metric-divider"></span>
+            <div><span class="metric-number">∞</span><span class="metric-label">Curiosity</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="profile-frame">
+            <div class="profile-backdrop"></div>
+            <img class="profile-img" id="heroProfileImg" src="images/profil.jpg" alt="Portrait of Tasykia Ayu Karina">
+            <div class="floating-card card-top"><i data-lucide="award"></i><div><strong>Pemimpin Muda</strong><span>Memimpin dengan tujuan</span></div></div>
+            <div class="floating-card card-bottom"><i data-lucide="mic-2"></i><div><strong>Public Speaker</strong><span>Berani menyampaikan gagasan</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Tentang Saya</span>
+          <h2 class="section-title">Mengenal Lebih Dekat <span class="gradient-text">Diri Saya</span></h2>
+          <p class="section-subtitle">Terus belajar, berkembang, dan memberikan kontribusi melalui setiap kesempatan.</p>
+        </div>
+        <div class="about-grid">
+          <article class="about-narrative glass-card">
+            <h3>Tentang Diri Saya</h3>
+            <p>Saya merupakan siswa di SMA Taruna Nusantara yang memiliki ketertarikan dalam bidang akademik, kepemimpinan, teknologi digital, dan pengembangan diri.</p>
+            <p>Saya aktif mengikuti berbagai kompetisi akademik maupun nonakademik serta memiliki pengalaman dalam organisasi, kepemimpinan, dan pelatihan. Bagi saya, setiap tantangan adalah kesempatan untuk memperoleh pengetahuan, mengembangkan potensi, dan memberikan kontribusi positif bagi lingkungan sekitar.</p>
+          </article>
+          <div class="profile-cards-grid">
+            <article class="info-card glass-card"><span class="info-label">Sekolah</span><span class="info-value">SMA Taruna Nusantara</span></article>
+            <article class="info-card glass-card"><span class="info-label">Asal</span><span class="info-value">Sidoarjo, Jawa Timur</span></article>
+            <article class="info-card glass-card"><span class="info-label">Bidang Minat</span><span class="info-value">Akademik, Teknologi Digital, Kepemimpinan</span></article>
+            <article class="info-card motto-card glass-card"><span class="info-label">Motto</span><span class="info-value">Chasing knowledge, creating opportunities, and inspiring others.</span></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-bg" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Pengalaman Organisasi</span>
+          <h2 class="section-title">Kepemimpinan & <span class="gradient-text">Organisasi</span></h2>
+          <p class="section-subtitle">Pengalaman jabatan, organisasi, dan kepemimpinan yang membentuk perjalanan saya.</p>
+        </div>
+        <div class="timeline" id="experienceTimeline"></div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Perjalanan Pendidikan</span>
+          <h2 class="section-title">Pendidikan</h2>
+        </div>
+        <div class="education-grid" id="educationGrid"></div>
+      </div>
+    </section>
+
+    <section class="section alt-bg" id="achievements">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Rekam Jejak Prestasi</span>
+          <h2 class="section-title">Prestasi & Kompetisi</h2>
+          <p class="section-subtitle">Rekam jejak prestasi dan kompetisi yang pernah saya ikuti.</p>
+        </div>
+        <div class="filter-group">
+          <div class="filter-pills" id="achievementYearFilters" aria-label="Saring prestasi berdasarkan tahun">
+            <button class="filter-pill active" type="button" data-year="all">Semua Tahun</button>
+            <button class="filter-pill" type="button" data-year="2025">2025</button>
+            <button class="filter-pill" type="button" data-year="2024">2024</button>
+            <button class="filter-pill" type="button" data-year="2022">2022</button>
+          </div>
+          <div class="filter-pills" id="achievementCategoryFilters" aria-label="Saring prestasi berdasarkan kategori">
+            <button class="filter-pill active" type="button" data-category="all">Semua Kategori</button>
+            <button class="filter-pill" type="button" data-category="Akademik & Olimpiade">Akademik</button>
+            <button class="filter-pill" type="button" data-category="Public Speaking & Seni">Public Speaking & Seni</button>
+            <button class="filter-pill" type="button" data-category="Kepramukaan">Kepramukaan</button>
+          </div>
+        </div>
+        <div class="achievements-grid" id="achievementsGrid"></div>
+        <div class="section-footer-action">
+          <button class="btn btn-secondary" id="toggleAchievementsBtn" type="button"><span id="toggleAchievementsText">Lihat Semua Prestasi</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Bakat dan Kemampuan</span>
+          <h2 class="section-title">Bakat & <span class="gradient-text">Kemampuan</span></h2>
+        </div>
+        <div class="skills-grid" id="skillsGrid"></div>
+        <div class="subsection-heading"><h3>Kemampuan yang Terus Saya Kembangkan</h3></div>
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <section class="section alt-bg" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Kegiatan dan Pengalaman</span>
+          <h2 class="section-title">Kegiatan & Pengalaman</h2>
+        </div>
+        <div class="filter-pills centered" id="projectFilters" aria-label="Saring kegiatan">
+          <button class="filter-pill active" type="button" data-filter="all">Semua</button>
+          <button class="filter-pill" type="button" data-filter="Kegiatan Akademik">Akademik</button>
+          <button class="filter-pill" type="button" data-filter="Kegiatan Kreatif">Kreatif</button>
+          <button class="filter-pill" type="button" data-filter="Organisasi">Organisasi</button>
+          <button class="filter-pill" type="button" data-filter="Dokumentasi Kegiatan">Kegiatan</button>
+          <button class="filter-pill" type="button" data-filter="Public Speaking">Public Speaking</button>
+        </div>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="speaking">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Pengembangan Diri</span>
+          <h2 class="section-title">Public Speaking</h2>
+        </div>
+        <div class="speaking-grid" id="speakingShowcase"></div>
+      </div>
+    </section>
+
+    <section class="section alt-bg" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Dokumentasi Kegiatan</span>
+          <h2 class="section-title">Dokumentasi <span class="gradient-text">Kegiatan</span></h2>
+          <p class="section-subtitle">Berbagai momen dari kegiatan dan pengalaman yang saya ikuti. Pilih foto untuk melihatnya lebih jelas.</p>
+        </div>
+        <div class="filter-pills centered" id="galleryFilters" aria-label="Saring dokumentasi">
+          <button class="filter-pill active" type="button" data-gallery="all">Semua</button>
+          <button class="filter-pill" type="button" data-gallery="Penghargaan dan Sertifikat">Prestasi</button>
+          <button class="filter-pill" type="button" data-gallery="Public Speaking">Public Speaking</button>
+          <button class="filter-pill" type="button" data-gallery="Kepemimpinan">Kepemimpinan</button>
+          <button class="filter-pill" type="button" data-gallery="Organisasi">Organisasi</button>
+          <button class="filter-pill" type="button" data-gallery="Kompetisi">Kompetisi</button>
+          <button class="filter-pill" type="button" data-gallery="Kegiatan Sekolah">Sekolah</button>
+          <button class="filter-pill" type="button" data-gallery="Momen Pribadi">Personal</button>
+        </div>
+        <div class="masonry-gallery" id="masonryGallery"></div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Mari Terhubung</span>
+          <h2 class="section-title">Hubungi <span class="gradient-text">Saya</span></h2>
+        </div>
+        <div class="contact-wrapper">
+          <article class="contact-info glass-card">
+            <h3>Informasi Kontak</h3>
+            <p class="contact-role">Pelajar • Penggerak Pendidikan • Public Speaker</p>
+            <div class="contact-details-list">
+              <div class="contact-detail-item"><span class="contact-icon"><i data-lucide="mail"></i></span><div><span class="detail-label">Email</span><a class="detail-value" href="mailto:tasykiaayukarina@gmail.com">tasykiaayukarina@gmail.com</a></div></div>
+              <div class="contact-detail-item"><span class="contact-icon"><i data-lucide="instagram"></i></span><div><span class="detail-label">Instagram</span><a class="detail-value" href="https://instagram.com/tasykiabrechtje" target="_blank" rel="noopener noreferrer">@tasykiabrechtje</a></div></div>
+            </div>
+            <div class="contact-action-buttons">
+              <a class="btn btn-primary" href="mailto:tasykiaayukarina@gmail.com"><i data-lucide="send"></i> Kirim Email</a>
+              <button class="btn btn-outline" id="contactCardBtn" type="button"><i data-lucide="contact"></i> Lihat Kartu Kontak</button>
+            </div>
+          </article>
+          <form class="contact-form glass-card" id="contactForm">
+            <h3>Kirim Pesan</h3>
+            <p class="form-hint">Pilih cara untuk mengirimkan pesan.</p>
+            <div class="channel-selector">
+              <button class="channel-btn active" type="button" data-channel="email"><i data-lucide="mail"></i> Email</button>
+              <button class="channel-btn" type="button" data-channel="instagram"><i data-lucide="instagram"></i> Pesan Instagram</button>
+            </div>
+            <div class="form-group">
+              <label for="senderName">Nama Anda</label>
+              <input id="senderName" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="form-group" id="senderEmailGroup">
+              <label for="senderEmail">Email Anda</label>
+              <input id="senderEmail" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="form-group">
+              <label for="senderSubject">Subjek</label>
+              <input id="senderSubject" name="subject" type="text" required>
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Pesan</label>
+              <textarea id="senderMessage" name="message" rows="5" required></textarea>
+            </div>
+            <button class="btn btn-primary full-width" type="submit"><i data-lucide="send"></i><span id="submitBtnText">Kirim Email</span></button>
+            <div class="form-feedback" id="formFeedback" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand"><span class="monogram">TAK</span><p>Setiap pengalaman adalah langkah untuk menjadi lebih baik.</p></div>
+      <div class="footer-meta"><p>© <span id="currentYear"></span> Tasykia Ayu Karina</p></div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Kembali ke atas"><i data-lucide="arrow-up"></i></button>
+
+  <div class="modal-backdrop" id="lightboxModal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" id="closeLightbox" type="button" aria-label="Tutup gambar"><i data-lucide="x"></i></button>
+      <div class="lightbox-media-wrapper">
+        <button class="lightbox-nav prev" id="lightboxPrev" type="button" aria-label="Gambar sebelumnya"><i data-lucide="chevron-left"></i></button>
+        <img id="lightboxImg" src="" alt="">
+        <button class="lightbox-nav next" id="lightboxNext" type="button" aria-label="Gambar berikutnya"><i data-lucide="chevron-right"></i></button>
+      </div>
+      <div class="lightbox-caption">
+        <span class="lightbox-badge" id="lightboxCategory"></span>
+        <h2 id="lightboxTitle"></h2>
+        <p id="lightboxDesc"></p>
+        <span id="lightboxCounter"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="cardModal" aria-hidden="true">
+    <div class="modal-dialog card-dialog">
+      <button class="modal-close" id="closeCardModal" type="button" aria-label="Tutup kartu kontak"><i data-lucide="x"></i></button>
+      <h2 class="modal-heading">Kartu Kontak Saya</h2>
+      <p class="modal-sub">Perkenalan singkat dan informasi untuk terhubung.</p>
+      <div class="business-card-preview">
+        <div class="bc-left"><img id="cardPreviewPhoto" src="images/profil.jpg" alt="Tasykia Ayu Karina"></div>
+        <div class="bc-right">
+          <span class="bc-tag">SMA TARUNA NUSANTARA</span>
+          <h4>Tasykia Ayu Karina</h4>
+          <p class="bc-role">Pelajar • Penggerak Pendidikan • Public Speaker</p>
+          <p class="bc-motto">“Chasing knowledge, creating opportunities, and inspiring others.”</p>
+          <div class="bc-contacts">
+            <span><i data-lucide="mail"></i> tasykiaayukarina@gmail.com</span>
+            <span><i data-lucide="instagram"></i> @tasykiabrechtje</span>
+            <span><i data-lucide="map-pin"></i> Sidoarjo, Jawa Timur</span>
+          </div>
+        </div>
+      </div>
+      <div class="card-modal-actions"><button class="btn btn-primary" id="downloadCardPngBtn" type="button"><i data-lucide="download"></i> Download PNG</button></div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
